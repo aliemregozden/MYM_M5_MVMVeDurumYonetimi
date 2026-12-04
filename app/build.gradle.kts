@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.leadercoders.mvvmvedurumyonetimi"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.leadercoders.mvvmvedurumyonetimi"
@@ -57,4 +57,5 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation("androidx.compose.material:material-icons-extended")
 }

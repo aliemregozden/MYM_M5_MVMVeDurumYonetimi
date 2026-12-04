@@ -1,5 +1,6 @@
 package com.leadercoders.mvvmvedurumyonetimi
 
+import android.annotation.SuppressLint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -7,16 +8,12 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.dp
-import com.leadercoders.mvvmvedurumyonetimi.ders1.D512_EkranDondurmeVeVeriKaybi
-import com.leadercoders.mvvmvedurumyonetimi.ders2.D523_SuTakipEkrani
+import com.leadercoders.mvvmvedurumyonetimi.ders4.D544_GorevListesiViewModel
 import com.leadercoders.mvvmvedurumyonetimi.ui.theme.GR01_MYM_M5_MVVMveDurumYonetimiTheme
 
 class MainActivity : ComponentActivity() {
+    @SuppressLint("ViewModelConstructorInComposable")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -24,9 +21,17 @@ class MainActivity : ComponentActivity() {
             GR01_MYM_M5_MVVMveDurumYonetimiTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //Ders 1
-                  //  D512_EkranDondurmeVeVeriKaybi(modifier = Modifier.padding(innerPadding))
-                //Ders2
-                    D523_SuTakipEkrani(modifier = Modifier.padding(innerPadding))
+                    //  D512_EkranDondurmeVeVeriKaybi(modifier = Modifier.padding(innerPadding))
+                    //Ders2
+                    //  D523_SuTakipEkrani(modifier = Modifier.padding(innerPadding))
+
+                    //Ders3
+                    // D534_NotHesaplaEkrani(modifier = Modifier.padding(innerPadding))
+                    //     D535_BmiHesaplayici_(modifier = Modifier.padding(innerPadding))
+
+                    //Ders4
+                 //   D543_GorevListesiEkrani(modifier = Modifier.padding(innerPadding))
+                    D544_GorevListesiViewModel(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
